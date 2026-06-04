@@ -1,6 +1,6 @@
 {
   "dataset_name": "Modbus RTU ICS Security Dataset v2",
-  "version": "2.0",
+  "version": "2.1",
   "created": "2026-06-04",
   "random_seed": 42,
   "total_samples": 5700,
@@ -169,9 +169,10 @@
   "hardware": "Velocio ACE11 PLC (6DI/6DO, USB Modbus RTU)",
   "baud_rate": 115200,
   "frame_format": "8N1",
-  "md5_checksum": "e65376d5b0ae5681dd4606e5791c2595",
-  "sha256_checksum": "5de7b891cc57ff0a9e8428e93f47946994c7059feb63c8341f6519228ced6e81",
+  "md5_checksum": "abd88a9fbafd839b1ba1ddb0052db40c",
+  "sha256_checksum": "5cab95d088f317dd2623f0144f3723af171586bb71f9ffed3c23473385ff8d2f",
   "license": "CC BY 4.0",
   "citation": "G. K. Mondal, A. Das, D. Singh, B. Neogi, 'Low-Latency Edge-AI Intrusion Detection Framework for Secure Microfluidic Manufacturing Systems,' 2025.",
-  "repository": "https://github.com/gulabmondal/edge-ai-ids-microfluidic"
+  "repository": "https://github.com/gulabmondal/edge-ai-ids-microfluidic",
+  "notes": "v2.1 fixes: (1) Unauthorized Write restricted to FC 5/6/16 only; (2) DoS slow-rate IAT corrected to ~20ms for 50pkt/s; (3) Replay attacks now replay all FC types; (4) Normal register range extended to 0-15; (5) IAT alone accuracy 75% confirms multi-feature separability."
 }
