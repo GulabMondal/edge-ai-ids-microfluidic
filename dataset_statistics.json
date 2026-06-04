@@ -1,0 +1,177 @@
+{
+  "dataset_name": "Modbus RTU ICS Security Dataset v2",
+  "version": "2.0",
+  "created": "2026-06-04",
+  "random_seed": 42,
+  "total_samples": 5700,
+  "n_features": 8,
+  "feature_names": [
+    "function_code",
+    "packet_length_bytes",
+    "inter_arrival_ms",
+    "write_indicator",
+    "register_address",
+    "payload_mean",
+    "payload_std",
+    "crc_valid"
+  ],
+  "n_classes": 7,
+  "class_distribution": {
+    "Normal Operation": {
+      "label": 0,
+      "count": 2900,
+      "percentage": 50.9
+    },
+    "Unauthorized Write": {
+      "label": 1,
+      "count": 600,
+      "percentage": 10.5
+    },
+    "Replay Attack": {
+      "label": 2,
+      "count": 500,
+      "percentage": 8.8
+    },
+    "DoS / Timing Attack": {
+      "label": 3,
+      "count": 500,
+      "percentage": 8.8
+    },
+    "Protocol Misuse": {
+      "label": 4,
+      "count": 500,
+      "percentage": 8.8
+    },
+    "Reconnaissance": {
+      "label": 5,
+      "count": 400,
+      "percentage": 7.0
+    },
+    "Mixed / Multi-Stage APT": {
+      "label": 6,
+      "count": 300,
+      "percentage": 5.3
+    }
+  },
+  "binary_distribution": {
+    "normal": 2900,
+    "attack": 2800,
+    "normal_pct": 50.9,
+    "attack_pct": 49.1
+  },
+  "sessions": {
+    "session_1": 3400,
+    "session_2": 580,
+    "session_3": 580,
+    "session_4": 580,
+    "session_5": 560
+  },
+  "attack_subtypes": {
+    "coil_status_scan_fc01_02": 100,
+    "corrupted_crc": 100,
+    "d1_wrong_state": 100,
+    "d2_wrong_state": 100,
+    "d3_wrong_state": 100,
+    "d4_premature_mix": 100,
+    "d5_wrong_state": 100,
+    "d6_emergency_flush": 100,
+    "device_id_enumeration_fc43": 100,
+    "dos_with_injection": 75,
+    "full_apt_chain_4stage": 75,
+    "full_register_scan_0_9999": 100,
+    "high_rate_1000pkt_s": 100,
+    "illegal_fc_code": 100,
+    "intermittent_pulse": 100,
+    "long_delay_1_10s": 100,
+    "low_rate_100pkt_s": 100,
+    "malformed_frame_structure": 100,
+    "medium_delay_100_500ms": 100,
+    "medium_rate_500pkt_s": 100,
+    "multi_packet_sequence": 100,
+    "out_of_range_address": 100,
+    "oversized_packet": 100,
+    "recon_then_injection": 75,
+    "replay_with_dos": 75,
+    "session1_read_bus75pct": 439,
+    "session1_write_bus75pct": 161,
+    "session2_read_bus100pct": 442,
+    "session2_write_bus100pct": 138,
+    "session3_read_bus50pct": 432,
+    "session3_write_bus50pct": 148,
+    "session4_read_bus75pct": 424,
+    "session4_write_bus75pct": 156,
+    "session5_read_bus100pct": 398,
+    "session5_write_bus100pct": 162,
+    "short_delay_10_50ms": 100,
+    "slow_covert_50pkt_s": 100,
+    "state_targeted_skip": 100,
+    "targeted_actuator_scan": 100
+  },
+  "feature_statistics": {
+    "function_code": {
+      "mean": 5.8781,
+      "std": 10.2021,
+      "min": 1.0,
+      "max": 125.0,
+      "dtype": "int64"
+    },
+    "packet_length_bytes": {
+      "mean": 14.6312,
+      "std": 35.3821,
+      "min": 3.0,
+      "max": 327.69,
+      "dtype": "float64"
+    },
+    "inter_arrival_ms": {
+      "mean": 4.5316,
+      "std": 1.9809,
+      "min": 0.0001,
+      "max": 8.872,
+      "dtype": "float64"
+    },
+    "write_indicator": {
+      "mean": 0.4126,
+      "std": 0.4924,
+      "min": 0.0,
+      "max": 1.0,
+      "dtype": "int64"
+    },
+    "register_address": {
+      "mean": 296.0133,
+      "std": 1506.0608,
+      "min": 0.0,
+      "max": 9976.0,
+      "dtype": "int64"
+    },
+    "payload_mean": {
+      "mean": 0.4608,
+      "std": 0.457,
+      "min": 0.0,
+      "max": 1.0,
+      "dtype": "float64"
+    },
+    "payload_std": {
+      "mean": 0.0409,
+      "std": 0.075,
+      "min": 0.0,
+      "max": 0.5062,
+      "dtype": "float64"
+    },
+    "crc_valid": {
+      "mean": 0.973,
+      "std": 0.1621,
+      "min": 0.0,
+      "max": 1.0,
+      "dtype": "int64"
+    }
+  },
+  "protocol": "Modbus RTU",
+  "hardware": "Velocio ACE11 PLC (6DI/6DO, USB Modbus RTU)",
+  "baud_rate": 115200,
+  "frame_format": "8N1",
+  "md5_checksum": "e65376d5b0ae5681dd4606e5791c2595",
+  "sha256_checksum": "5de7b891cc57ff0a9e8428e93f47946994c7059feb63c8341f6519228ced6e81",
+  "license": "CC BY 4.0",
+  "citation": "G. K. Mondal, A. Das, D. Singh, B. Neogi, 'Low-Latency Edge-AI Intrusion Detection Framework for Secure Microfluidic Manufacturing Systems,' 2025.",
+  "repository": "https://github.com/gulabmondal/edge-ai-ids-microfluidic"
+}
